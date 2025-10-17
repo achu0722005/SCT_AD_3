@@ -20,9 +20,7 @@ A simple **Stopwatch app** built with **Flutter** that allows you to track time,
 
 ## Screenshots
 
-*(Add your screenshots here by replacing the links)*
-
-![Stopwatch](https://via.placeholder.com/300x600.png?text=Stopwatch+App)
+![Stopwatch](assets/images/img.png)
 
 ---
 
@@ -106,7 +104,6 @@ Laps are inserted at the top of the list for easy viewing.
 ## License
 
 This project is licensed by Akshay And made with ❤️ in  India.
-
 
 ---
  
